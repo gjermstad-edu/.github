@@ -47,6 +47,10 @@ Høyskolen Kristiania / College Kristiania campus Bergen
   - [Arbeidskrav i PG5602, høsten 2025](https://github.com/gjermstad-edu/pg5602_mandatory-assignment_ToDo-app_H2025)
 - PRO203 Smidig prosjekt (Karakter: A) - _kommer_
 
+#### 6. semester (våren 2026)
+- PJ6100 Undersøkelsesmetoder (Karakter: B) - _kommer_
+- BAO304 Bachelorprosjekt (Karakter: A) - _kommer_
+
 -----
 
 ## Tidligere eksamensoppgaver ved IT-studiene i Kristiania
