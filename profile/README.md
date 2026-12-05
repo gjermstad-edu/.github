@@ -45,7 +45,7 @@ Høyskolen Kristiania / College Kristiania campus Bergen
   - [konteeksamen Kryssplattform, februar 2026](https://github.com/gjermstad-edu/tds200_h2025_continuation-exam) (Karakter: A)
 - [PG5602 iOS programmering](https://github.com/gjermstad-edu/PG5602_iOS_exam_H2025) (Karakter: A)
   - [Arbeidskrav i PG5602, høsten 2025](https://github.com/gjermstad-edu/pg5602_mandatory-assignment_ToDo-app_H2025)
-- [PRO203 Smidig prosjekt](https://github.com/gjermstad-edu/PRO203_smidig-prosjekt_exam_H2025) (Karakter: A) - _kommer_
+- [PRO203 Smidig prosjekt](https://github.com/gjermstad-edu/PRO203_smidig-prosjekt_exam_H2025) (Karakter: A)
 
 #### 6. semester (våren 2026)
 - PJ6100 Undersøkelsesmetoder (Karakter: B) - _kommer_
